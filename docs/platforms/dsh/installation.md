@@ -2,7 +2,7 @@
 
 ## Prerequisites
 
-- Python 3.10+
+- Python 3.11+
 - Node.js 22.19 or newer, as required by DSH
 - A DSH profile such as `web`, `tui`, or `headless`
 - The `dsh` command available on `PATH`

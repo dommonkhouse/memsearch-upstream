@@ -44,7 +44,7 @@ uv run ruff check src/ tests/      # lint
 uv run ruff format src/ tests/     # format
 ```
 
-- Python 3.10+ with `from __future__ import annotations` for type hints.
+- Python 3.11+ with `from __future__ import annotations` for type hints.
 - Code and comments in English.
 - Line length limit: 120 characters.
 

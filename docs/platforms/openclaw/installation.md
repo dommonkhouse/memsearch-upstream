@@ -3,7 +3,7 @@
 ## Prerequisites
 
 - OpenClaw >= 2026.3.22
-- Python 3.10+
+- Python 3.11+
 - memsearch installed: `uv tool install "memsearch[onnx]"`
 
 ## Install from ClawHub (recommended)
