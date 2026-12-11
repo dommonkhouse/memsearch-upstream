@@ -3,7 +3,7 @@
 ## Prerequisites
 
 - OpenCode with plugin support
-- Python 3.10+
+- Python 3.11+
 - memsearch installed: `uv tool install "memsearch[onnx]"`
 - POSIX shell environment for the plugin helper scripts (`bash` + `python3`)
 

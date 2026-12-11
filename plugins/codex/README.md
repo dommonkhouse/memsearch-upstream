@@ -5,7 +5,7 @@ Automatic persistent memory for [Codex](https://github.com/openai/codex). Every 
 ## Prerequisites
 
 - [Codex](https://github.com/openai/codex) v0.116.0+
-- Python 3.10+
+- Python 3.11+
 
 ## Install
 

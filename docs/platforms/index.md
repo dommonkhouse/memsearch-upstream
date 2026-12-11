@@ -112,6 +112,6 @@ All plugins write standard markdown and derive collection names from the project
 
 ## Prerequisites (all platforms)
 
-- **Python 3.10+**
+- **Python 3.11+**
 - **memsearch** installed: `uv tool install "memsearch[onnx]"` (or `pip install "memsearch[onnx]"`)
 - First-time ONNX model download: ~558 MB from HuggingFace Hub (cached after first run)
